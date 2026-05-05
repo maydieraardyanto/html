@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <style>
+            .navbar {
+                width : 100%;
+                height : 50px;
+                background-color: black;
+                color: white;
+                font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+                justify-content: space-between;
+                align-items: center;
+                padding: 15px 30px;
+                display: flex;
+            }
+            .nav-links a {
+                color: white;
+                margin-right: 20px;
+                padding: 20px;
+            }
+            .nav-links a:hover {
+                background-color: rgb(92, 90, 90);
+            }
+            .foto img {
+                weight: 60px;
+                height: 60px;
+            }
+
+
+            body {
+                background-color: lightgrey;
+                align-items: center;
+                margin: 0 auto;
+            }
+            h2 {
+                text-align: center;
+                margin-bottom: 20px;
+            }
+            .card {
+                background-color: white;
+                border-radius: 10px;
+                display: flex;
+                padding: 10px;
+                margin-bottom: 20px;
+                box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+                max-width: 600px;
+                align-items: center;
+                margin-left: auto;
+                margin-right: auto;
+            }
+            .card img {
+                width: 100px;
+                height: 70px;
+                object-fit: cover;
+                border-radius: 8px;
+                margin-right: 15px;
+            }
+            .card-content h2 {
+                margin-left: 5px;
+                color: rgb(0, 149, 255);
+            }
+            .card-content p {
+                color: black;
+                margin: 0;
+            }
+
+
+            .footer {
+                background-color: grey;
+                color: white;
+                padding: 30px 20px 10px;
+                font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+            }
+            .footer-container {
+                display: flex;
+                justify-content: space-between;
+                flex-wrap: wrap;
+                max-width: 1000px;
+                margin: 0 auto;
+            }
+            .footer-section {
+                flex: 1;
+                min-width: 220px;
+                margin: 10px 20px;
+            }
+            .footer-section h4 {
+                margin-bottom: 10px;
+                font-weight: bold;
+            }
+            .footer-section p {
+                margin: 5px 0;
+                line-height: 1.6;
+            }
+            .footer-bottom {
+                text-align: center;
+                margin-top: 20px;
+                color: lightgrey;
+            }
+            body {
+                height: 100%;
+                margin: 0;
+            }
+            .wrapper {
+                min-height: 100vh;
+                display: flex;
+                flex-direction: column;
+            }
+            .footer {
+                margin-top: auto;
+            }
+        </style>
+    </head>
+    <body>
+        <div class="navbar">
+            <div class="foto">
+                <img src="MOXELGA.png">
+            </div>
+            <div class="nav-links">
+                <a href="beranda.html">Beranda</a>
+                <a href="infoTugas.html">Info Tugas</a>
+                <a href="strukturKelas.html">Struktur Kelas</a>
+                <a href="jadwalPiket.html">Jadwal Piket</a>
+            </div>
+        </div>
+
+
+        <h2>Daftar Tugas Kelas</h2>
+        <div class="card">
+            <img src="lego.jpeg">
+            <div class="card-content">
+                <h2>Tugas 1: Desain Poster</h2>
+                <p>Buat poster kegiatan sekolah menggunakan Canva atau Photoshop.</p>
+            </div>
+        </div>
+        <div class="card">
+            <img src="lamp.jpeg">
+            <div class="card-content">
+                <h2>Tugas 2: Artikel Opini</h2>
+                <p>Tulis artikel opini minimal 300 kata tentang isu sosial di sekitar.</p>
+            </div>
+        </div>
+        <div class="card">
+            <img src="stationary.jpeg">
+            <div class="card-content">
+                <h2>Tugas 3: Video Presentasi</h2>
+                <p>Rekam presentasi tentang materi pelajaran IPS dan upload ke Youtube (privat).</p>
+            </div>
+        </div>
+        <div class="card">
+            <img src="book.jpeg">
+            <div class="card-content">
+                <h2>Tugas 4: Resume Buku</h2>
+                <p>Buat ragkuman dari buku fiksi atau non-fiksi favorit kalian dalam 1 halaman.</p>
+            </div>
+        </div>
+        <div class="card">
+            <img src="tree.jpeg">
+            <div class="card-content">
+                <h2>Tugas 5: Infografis</h2>
+                <p>Desain infografis bertema "Bahaya Sampah Plastik" dan kirim via Google Drive.</p>
+            </div>
+        </div>
+        <footer class="footer">
+            <div class="footer-container">
+              <div class="footer-section">
+                <h4>Tentang Kami</h4>
+                <p>Kami adalah tim pengembang web yang berdedikasi untuk Kelas Anda.</p>
+              </div>
+              <div class="footer-section">
+                <h4>Sosial Media</h4>
+                <ul>
+                  <li>Facebook</li>
+                  <li>Instagram</li>
+                  <li>Twitter</li>
+                  <li>LinkedIn</li>
+                </ul>
+              </div>
+              <div class="footer-section">
+                <h4>Kontak</h4>
+                <p>Email: info@moklet.com</p>
+                <p>Telepon: (021) 101-1011</p>
+                <p>Alamat: Jl. Danau Ranau No. 1, Sawojajar Malang</p>
+              </div>
+            </div>
+            <div class="footer-bottom">
+              &copy; 2025 Mokleters. All rights reserved.
+            </div>
+          </footer>
+        </div>
+    </body>
+</html>

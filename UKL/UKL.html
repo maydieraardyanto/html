@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    .nav {
+        justify-content: space-between;
+        align-items: center;
+        background-color: black;
+        padding: 0 24px;
+        height: 60px;
+        display: flex;
+        font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    }
+    .logo {
+        height: 50px;
+    }
+    .menu {
+        display: flex;
+        gap: 24px;
+    }
+    .menu a {
+        color: white;
+        font-size: 16px;
+        padding: 15px;
+        border-radius: 6px;
+        text-decoration: none;
+    }
+    .menu a:hover {
+        background-color: lightgrey;
+    }
+    .footer {
+    background-color: grey;
+    color: white;
+    padding: 40px 20px 20px;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    margin-top: auto;
+    }
+    .footer-container {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    max-width: 1200px;
+    margin: auto;
+    }
+    .footer-section {
+    flex: 1 1 300px;
+    margin: 10px;
+    }
+    .footer-section h4 {
+    margin-bottom: 10px;
+    font-size: 16px;
+    color: white;
+    }
+    .footer-section p,
+    .footer-section a {
+    color: lightgrey;
+    font-size: 14px;
+    text-decoration: none;
+    line-height: 1.8;
+    }
+    .footer-section a:hover {
+    color: white;
+    }
+    .footer-bottom {
+    text-align: center;
+    margin-top: 20px;
+    font-size: 13px;
+    color: lightgrey;
+    }
+    html, body {
+        height: 100%;
+        margin: 0;
+    }
+    .wrapper {
+        min-height: 100vh;
+        display: flex;
+        flex-direction: column;
+    }
+</style>
+<body>
+    <div class="wrapper">
+    <header class = "nav">
+        <img src="MOXELGA.png" alt = "logo" class = "logo">
+        <nav class = "menu">
+            <a href = "#"> Beranda </a>
+            <a href = "Info Tugas.html"> Info Tugas </a>
+            <a href = "Struktur Kelas.html"> Struktur Kelas </a>
+            <a href = "Jadwal Piket.html"> Jadwal Piket </a>
+        </nav>
+    </header>
+    <footer class="footer">
+        <div class="footer-container">
+          <div class="footer-section">
+            <h4>Tentang Kami</h4>
+            <p>Kami adalah tim pengembang web yang berdedikasi untuk Kelas Anda.</p>
+          </div>
+          <div class="footer-section">
+            <h4>Sosial Media</h4>
+            <ul>
+              <li><a href="#">Facebook</a></li>
+              <li><a href="#">Instagram</a></li>
+              <li><a href="#">Twitter</a></li>
+              <li><a href="#">LinkedIn</a></li>
+            </ul>
+          </div>
+          <div class="footer-section">
+            <h4>Kontak</h4>
+            <p>Email: info@moklet.com</p>
+            <p>Telepon: (021) 101-1011</p>
+            <p>Alamat: Jl. Danau Ranau No. 1, Sawojajar Malang</p>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          &copy; 2025 Mokleters. All rights reserved.
+        </div>
+      </footer>
+    </div>
+</body>
+</html>
